@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Árisson Rodrigues 👋
+📍 I'm from Belém, PA - Brazil
+📊 Data Analyst working with SQL, Python, dashboards and KPIs
+🎓 Systems Analysis and Development degree from UniSENAI
+☀️ Building SolarTrack, a BI platform for solar assets with Python and Streamlit
+💪 Turning data into decisions, one query at a time
+Languages & Tools
 
-<!--
-**ArissonSilva13/ArissonSilva13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My Skills
 
-Here are some ideas to get you started:
+Contact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn
